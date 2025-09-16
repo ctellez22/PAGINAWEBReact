@@ -1,0 +1,12 @@
+{
+  "login": {
+    "title": "Inicia sesión",
+    "email": "Correo",
+    "password": "Contraseña",
+    "hint": "La contraseña debe tener exactamente 8 caracteres.",
+    "enter": "Entrar",
+    "badEmail": "Correo inválido",
+    "badPwd": "La contraseña debe tener 8 caracteres"
+  },
+  "home": { "run": "RUN", "swim": "SWIM", "bike": "BIKE" }
+}

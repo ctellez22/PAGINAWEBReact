@@ -1,0 +1,12 @@
+{
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "hint": "Password must be exactly 8 characters.",
+    "enter": "Enter",
+    "badEmail": "Invalid email",
+    "badPwd": "Password must be 8 characters"
+  },
+  "home": { "run": "RUN", "swim": "SWIM", "bike": "BIKE" }
+}
